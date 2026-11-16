@@ -6,13 +6,13 @@ window.WH_JOBS = {
   meta: {
     title: "条条大路通罗马",
     subtitle: "武汉 · 个人记录",
-    issue: 1,
-    issue_label: "第 01 期 · 试刊",
-    generated_at: "2026-11-12",
-    period_start: "2026-10-13",
-    period_end: "2026-11-12",
+    issue: 2,
+    issue_label: "第 02 期",
+    generated_at: "2026-11-16",
+    period_start: "2026-11-09",
+    period_end: "2026-11-15",
     cadence: "每周一 10:00 更新上一周",
-    next_update: "2026-11-16",
+    next_update: "2026-11-23",
     profile: "中南财经政法大学 · 国际商务硕士",
     note: "首期把近 30 天仍可参与的信息一次性补齐；高校索引覆盖教育部备案的 83 所武汉普通高校（公办/民办、本科/专科）。此后每周一只追加上一周新发布的信息，历史记录全部保留。"
   },
@@ -26,6 +26,15 @@ window.WH_JOBS = {
       added: 18,
       recommended: 11,
       note: "近 30 天补录。建立 83 所武汉普通高校索引；本期新增武设辅导员、汉口学院中层干部，可看方向增至 11 条。"
+    },
+    {
+      id: 2,
+      label: "第 02 期",
+      date: "2026-11-16",
+      period: "2026-11-09 — 2026-11-15",
+      added: 3,
+      recommended: 2,
+      note: "本期新增 3 条：华农生命科学交叉学院人事科研秘书、湖北交投供应链金融业务岗、武大质量院培训主管（已截止）。前两条可看。"
     }
   ],
 
@@ -74,6 +83,16 @@ window.WH_JOBS = {
       name: "汉口学院人力资源部",
       channel: "高校官网",
       url: "https://hr.hkxy.edu.cn/25784/"
+    },
+    {
+      name: "武汉大学质量发展战略研究院",
+      channel: "高校官网",
+      url: "https://www.iqds.whu.edu.cn/rczp.htm"
+    },
+    {
+      name: "湖北交投集团招聘平台",
+      channel: "企业官网",
+      url: "https://zp.hbjttz.com/societyRecruitment.html"
     }
   ],
 
@@ -663,6 +682,105 @@ window.WH_JOBS = {
         { name: "就业指导办公室副处长", headcount: 1, note: "就业/校企合作" },
         { name: "科创孵化器负责人", headcount: 1, note: "双创/孵化器" }
       ]
+    }    ,
+    {
+      id: "hzau-20261113-hr-secretary",
+      unit: "华中农业大学",
+      unit_detail: "生命科学交叉学院",
+      type: "高校",
+      type_detail: "教育部直属 · 211 / 双一流",
+      channel: "高校官网",
+      position: "人事科研秘书",
+      headcount: 1,
+      headcount_label: "1 人",
+      publish_date: "2026-11-13",
+      start_date: "2026-11-13",
+      deadline: "2026-11-27",
+      deadline_time: "未注明",
+      location: "武汉市 · 洪山区",
+      employment: "派遣",
+      education: "硕士及以上",
+      experience: "不限（有主要学生干部经历）",
+      major: "农学、生物学相关优先",
+      age: "38 周岁及以下",
+      party: "不限",
+      fit: "B",
+      fit_label: "可看",
+      fit_reason: "硕士即可，农学/生物学只是“优先”不是硬性；要求英语流利、学生干部经历、AI 素养和稳定 3 年。国际商务的英语、写作、数据分析与沟通能对上，但需接受派遣和学院人事事务。",
+      summary: "教师岗位聘任、职称评聘、人员考核、人才项目申报、科研项目与成果转化、学院日常人事管理。",
+      tags: ["人事", "科研秘书", "硕士", "派遣", "英语"],
+      source: "华中农业大学人力资源部",
+      source_url: "https://rsc.hzau.edu.cn/xwzx/zpxx.htm",
+      announcement_url: "https://rsc.hzau.edu.cn/info/1028/6974.htm"
+    },
+    {
+      id: "hbjt-20261111-supply-chain-finance",
+      unit: "湖北交投资本投资有限公司",
+      unit_detail: "供应链金融业务岗",
+      type: "国央企",
+      type_detail: "省属国企 · 湖北交投集团",
+      channel: "企业官网",
+      position: "供应链金融业务岗",
+      headcount: 1,
+      headcount_label: "1 人",
+      publish_date: "2026-11-11",
+      start_date: "2026-11-11",
+      deadline: "招满即止",
+      deadline_time: "未注明",
+      rolling: true,
+      location: "武汉市",
+      employment: "企业聘用",
+      education: "本科及以上（硕士优先）",
+      experience: "1 年以上商业保理/融资租赁/银行信贷/投资/证券投行经验",
+      major: "经济、金融、会计、法律等",
+      age: "35 周岁及以下",
+      party: "不限",
+      fit: "B",
+      fit_label: "可看",
+      fit_reason: "经济金融方向与背景相关，硕士优先；但要求 1 年以上商业保理、融资租赁、银行信贷或投资经验，需确认现有经历能否对上。岗位在武汉，集团平台稳定。",
+      summary: "开拓维护供应链金融客户与金融机构，负责尽调、材料、审批、投放和贷后管理，完善制度流程并做行业研究。",
+      tags: ["供应链金融", "国企", "本科可报", "1 年经验", "武汉"],
+      source: "湖北交投集团招聘平台",
+      source_url: "https://zp.hbjttz.com/societyRecruitment.html",
+      announcement_url: "https://zp.hbjttz.com/societyPosition/1538.html",
+      group_id: "hbjt-20261111-q4",
+      group_total: 30,
+      group_note: "湖北交投四季度社会招聘共 30 人，分布在 7 家子公司；此处只拆出与商科背景最接近的供应链金融岗。",
+      group_positions: [
+        { name: "基金业务岗（产业投资岗）", headcount: 1, note: "经济类" },
+        { name: "基金业务岗（基础设施投资岗）", headcount: 1, note: "经济类" },
+        { name: "基金业务岗（机构拓展岗）", headcount: 1, note: "经济类" }
+      ]
+    },
+    {
+      id: "whu-20261111-training-manager",
+      unit: "武汉大学",
+      unit_detail: "质量发展战略研究院",
+      type: "高校",
+      type_detail: "教育部直属 · 985 / 双一流",
+      channel: "高校官网",
+      position: "培训主管",
+      headcount: 1,
+      headcount_label: "1 人",
+      publish_date: "2026-11-11",
+      start_date: "2026-11-11",
+      deadline: "2026-11-15",
+      deadline_time: "未注明",
+      location: "武汉市 · 武昌区",
+      employment: "派遣",
+      education: "本科及以上",
+      experience: "高校教育工作经验，有一定培训资源",
+      major: "不限",
+      age: "45 周岁及以下",
+      party: "不限",
+      fit: "C",
+      fit_label: "暂存",
+      fit_reason: "本科即可，但要求高校教育工作经验、熟悉教育行业渠道并具备社会培训资源；更偏市场拓展。已于 11-15 截止，保留作高校培训岗位样本。",
+      summary: "高端培训项目市场分析、推广渠道拓展、客户需求收集与项目方案制定。",
+      tags: ["培训", "市场", "本科可报", "派遣", "已截止"],
+      source: "武汉大学质量发展战略研究院",
+      source_url: "https://www.iqds.whu.edu.cn/rczp.htm",
+      announcement_url: "https://www.iqds.whu.edu.cn/info/1444/135735.htm"
     }
   ]
 };

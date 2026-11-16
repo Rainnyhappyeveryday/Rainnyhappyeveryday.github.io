@@ -432,14 +432,14 @@
         说明
       </button>
     </nav>
-    <div class="sidebar-foot">第 01 期 · 试刊<br>10.13—11.12</div>
+    <div class="sidebar-foot" id="sidebar-period">第 02 期<br>11.09—11.15</div>
   </aside>
 
   <div class="main">
     <header class="topbar">
       <div class="crumb">武汉 <span>/</span> <b>近期记录</b></div>
       <div class="top-actions">
-        <span class="date">2026.11.12</span>
+        <span class="date" id="top-date">2026.11.16</span>
         <button class="icon-btn" id="print-btn" type="button" title="打印" aria-label="打印">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
         </button>
@@ -624,7 +624,7 @@
     <p><b>C · 暂存：</b>博士、医师资格、特定理工科专业等硬门槛，当前不适合，但保留下来看趋势。</p>
     <div class="note">有些方向采用派遣、合同或校方直接聘用。页面会如实标注方式，不把派遣写成长期。</div>
     <h3>数据与更新</h3>
-    <p>首期为 2026-11-12 的近 30 天补录，共 18 条；高校索引覆盖教育部备案的 83 所武汉普通高校。此后每周一 10:00 只追加上一周的新内容，旧记录保留。未写明的地方标注“未注明”，不做推测。</p>
+    <p>第 01 期（2026-11-12）为近 30 天补录，共 18 条；第 02 期起每周一 10:00 追加上一周的新内容，旧记录保留。高校索引覆盖教育部备案的 83 所武汉普通高校。未写明的地方标注“未注明”，不做推测。</p>
   </div>
 </dialog>
 
@@ -671,8 +671,12 @@
   var TYPE_LABEL = { "高校": "高校", "职校": "职校", "国央企": "企业", "事业单位": "事业", "科研院所": "研究" };
   var EMP_LABEL = { "长期": "长期", "企业聘用": "企业", "合同": "合同", "派遣": "派遣", "未注明": "未注明" };
   var WEEKDAYS = ["周日", "周一", "周二", "周三", "周四", "周五", "周六"];
-  var DATE_MIN = DATA.meta.period_start || "2026-01-01";
-  var DATE_MAX = DATA.meta.period_end || "2026-12-31";
+  var DATE_MIN = JOBS.reduce(function (min, job) {
+    return job.publish_date && job.publish_date < min ? job.publish_date : min;
+  }, DATA.meta.period_start || "2026-01-01");
+  var DATE_MAX = JOBS.reduce(function (max, job) {
+    return job.publish_date && job.publish_date > max ? job.publish_date : max;
+  }, DATA.meta.period_end || "2026-12-31");
   var FAV_KEY = "ttdltlm.favorites.v1";
   var HIDDEN_KEY = "ttdltlm.hidden.v1";
 
@@ -830,6 +834,13 @@
     document.getElementById("stat-total").textContent = JOBS.length;
     document.getElementById("stat-open").textContent = open;
     document.getElementById("stat-universities").textContent = UNIS.length || 83;
+    var meta = DATA.meta;
+    var topDate = document.getElementById("top-date");
+    if (topDate && meta.generated_at) topDate.textContent = fmtLong(meta.generated_at);
+    var side = document.getElementById("sidebar-period");
+    if (side && meta.issue_label) {
+      side.innerHTML = esc(meta.issue_label) + "<br>" + esc(fmtMD(meta.period_start)) + "—" + esc(fmtMD(meta.period_end));
+    }
   }
 
   function matches(job) {
